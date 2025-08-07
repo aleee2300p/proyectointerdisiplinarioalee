@@ -1,0 +1,31 @@
+<html>
+<head>
+<title>proyecto formulario</title>
+</head>
+<body style="background-color: #001f3f; font-family: Arial, sans-serif; color: white;font-size:42px;">
+<div>
+  <form method="post">
+    <label for="fecha">Fecha de producción:</label>
+    <input type="date" id="fecha" name="fecha" required>
+     <br>
+    <label for="cantidad">Cantidad de ladrillos:</label>
+    <input type="number" id="cantidad" name="cantidad" min="1" required>
+      <br>
+    <label for="tipo">Tipo de plástico:</label>
+    <input type="text" id="tipo" name="tipo" required>
+       
+    
+<p style font-family="arial;color:white"> Color de Ladrillos <input type="color" name="color">  </p>
+       
+    <label for="responsable">Responsable:</label>
+    <input type="text" id="responsable" name="responsable" required>
+      <br>
+    <label for="costo">Costo aproximado ($):</label>
+    <input type="number" id="costo" name="costo" step="0.01" min="0" required>
+    <p style font-family="arial;color:white"> Peso de Ladrillos <input type="number" name="Peso"> Kg </p>     
+    <button type="submit">Enviar</button>
+	<br>
+  </form>
+</div>
+</body>
+</html>
